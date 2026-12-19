@@ -13,6 +13,10 @@ Live CSV source endpoint: `https://auroraoval.com/api/studies/solar-cycle-25-26.
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://auroraoval.com/mcp`
 - Companion MIT MCP connector repo: [StoicEnso/auroraoval-mcp](https://github.com/StoicEnso/auroraoval-mcp)
 
+## Official Mirrors
+
+- Kaggle (CC BY 4.0): [Solar Cycle 25 Aurora Clear-Sky Dataset](https://www.kaggle.com/datasets/ihusan00/solar-cycle-25-aurora-clear-sky-dataset)
+
 ## Video Walkthroughs
 
 Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/channel/UC9xEkyr4OKcdWkwq9DEqIUg)
