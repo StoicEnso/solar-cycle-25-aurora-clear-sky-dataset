@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Solar Cycle 25 Clear-Sky Aurora Dataset (2024 to 2026, 8 Arctic Hubs)"
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Luli Labs Limited (AuroraOval)"
+    website: "https://auroraoval.com"
+    address: "27 Old Gloucester Street"
+    city: "London"
+    post-code: "WC1N 3AX"
+    country: "GB"
+license: CC-BY-4.0
+url: "https://auroraoval.com/studies/solar-cycle-25-26-clear-sky-aurora-odds"
+repository-code: "https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset"
+date-released: "2026-12-19"
+version: "1.0.0"
