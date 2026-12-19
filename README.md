@@ -1,5 +1,7 @@
 # Solar Cycle 25 Clear-Sky Aurora Dataset (2024 to 2026)
 
+![Solar Cycle 25 Clear-Sky Aurora Odds Across 8 Arctic Hubs](charts/auroraoval-solar-cycle-25-clear-sky-odds-1200x675.png)
+
 Monthly public-source reanalysis dataset matching NOAA SWPC archived 3-hour estimated planetary K (Kp) values to hourly ERA5 total cloud cover across eight Arctic aurora-viewing hubs from January 2024 through November 2026 (`271` monthly hub rows, `92,502` matched nighttime hub-hours).
 
 Canonical study and interactive charts: [Solar Cycle 25, 2024 to 26: Geomagnetic Activity and Clear-Sky Opportunity](https://auroraoval.com/studies/solar-cycle-25-26-clear-sky-aurora-odds)
@@ -11,7 +13,19 @@ Live CSV source endpoint: `https://auroraoval.com/api/studies/solar-cycle-25-26.
 - Clear-sky guide: [Aurora Forecast vs. Cloud Cover](https://auroraoval.com/guides/aurora-forecast-vs-cloud-cover)
 - Live MCP & API documentation: [auroraoval.com/docs](https://auroraoval.com/docs)
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://auroraoval.com/mcp`
+- Google A2A Agent Card (live JSON): `https://auroraoval.com/.well-known/agent.json`
 - Companion MIT MCP connector repo: [StoicEnso/auroraoval-mcp](https://github.com/StoicEnso/auroraoval-mcp)
+
+## Live `/tonight/*` Arctic & Nordic Destination Hubs (14 Locations)
+
+While the 35-month historical ERA5 reanalysis CSV covers the `8` core study hubs (`Yellowknife`, `Fairbanks`, `Reykjavik`, `Whitehorse`, `Saariselka`, `Rovaniemi`, `Abisko`, `Tromso`), live clear-sky tonight forecasts now cover `14` Arctic and Nordic destinations:
+
+- **Norway:** [Tromso](https://auroraoval.com/tonight/tromso), [Alta](https://auroraoval.com/tonight/alta), [Lofoten](https://auroraoval.com/tonight/lofoten)
+- **Finland:** [Rovaniemi](https://auroraoval.com/tonight/rovaniemi), [Saariselka](https://auroraoval.com/tonight/saariselka), [Ivalo](https://auroraoval.com/tonight/ivalo), [Levi](https://auroraoval.com/tonight/levi)
+- **Sweden:** [Abisko](https://auroraoval.com/tonight/abisko), [Kiruna](https://auroraoval.com/tonight/kiruna)
+- **Iceland:** [Reykjavik](https://auroraoval.com/tonight/reykjavik), [Akureyri](https://auroraoval.com/tonight/akureyri)
+- **Canada:** [Yellowknife](https://auroraoval.com/tonight/yellowknife), [Whitehorse](https://auroraoval.com/tonight/whitehorse)
+- **United States:** [Fairbanks](https://auroraoval.com/tonight/fairbanks)
 
 ## Official Mirrors
 
@@ -29,11 +43,13 @@ Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/chan
 
 - Across `92,502` matched nighttime hub-hours (`is_day = 0`), `17,070` hours (`18.5%`) had modelled ERA5 total cloud cover at or below `30%`.
 - During geomagnetic storm hours (`Kp >= 5`, G1 threshold), `3,739` hub-hours occurred across the eight hubs, and `748` (`20.0%`) had clear modelled skies. Roughly `80.0%` of storm hub-hours were clouded out.
+- Per-hub G1+ clear-sky range across the 35-month study (`Jan 2024` to `Nov 2026`): Yellowknife `30.7%` (`127/414` G1+ hours clear) versus Tromso `9.4%` (`46/490` G1+ hours clear).
 
 ## File Inventory
 
 | File | Description |
 | :- | :- |
+| `charts/auroraoval-solar-cycle-25-clear-sky-odds-1200x675.png` | Solar Cycle 25 clear-sky aurora odds chart across 8 Arctic hubs (1200x675 PNG) |
 | `data/solar-cycle-25-26.csv` | 271 monthly rows across 8 Arctic hubs (Jan 2024 to Nov 2026) |
 | `scripts/analyze.py` | Zero-dependency Python script that prints overall and per-hub clear-sky shares |
 | `LICENSE` | Creative Commons Attribution 4.0 International (CC BY 4.0) |

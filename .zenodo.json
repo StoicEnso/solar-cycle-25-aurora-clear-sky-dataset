@@ -4,7 +4,7 @@
   "description": "<p>Monthly public-source reanalysis dataset matching NOAA SWPC archived 3-hour estimated planetary K (Kp) values to hourly ERA5 total cloud cover across eight Arctic aurora-viewing hubs from January 2024 through November 2026 (271 monthly hub rows, 92,502 matched nighttime hub-hours).</p><p>Key findings: Across 92,502 matched nighttime hub-hours (is_day = 0), 17,070 hours (18.5%) had modelled ERA5 total cloud cover at or below 30%. During geomagnetic storm hours (Kp &gt;= 5, G1 threshold), 3,739 hub-hours occurred and 748 (20.0%) had clear modelled skies.</p><p>Canonical study and interactive charts: <a href=\"https://auroraoval.com/studies/solar-cycle-25-26-clear-sky-aurora-odds\">AuroraOval Solar Cycle 25 Study</a>. Live CSV endpoint: <a href=\"https://auroraoval.com/api/studies/solar-cycle-25-26.csv\">solar-cycle-25-26.csv</a>.</p><p>Maintained by Luli Labs Limited (UK Company No. 16050221), independent observatory tool, not affiliated with NOAA or any government agency.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-19",
   "creators": [
     {
