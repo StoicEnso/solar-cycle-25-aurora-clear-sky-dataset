@@ -6,6 +6,13 @@ Canonical study and interactive charts: [Solar Cycle 25, 2024 to 26: Geomagnetic
 
 Live CSV source endpoint: `https://auroraoval.com/api/studies/solar-cycle-25-26.csv`
 
+## Related Live Guides & Remote MCP
+
+- Clear-sky guide: [Aurora Forecast vs. Cloud Cover](https://auroraoval.com/guides/aurora-forecast-vs-cloud-cover)
+- Live MCP & API documentation: [auroraoval.com/docs](https://auroraoval.com/docs)
+- Remote MCP endpoint (Streamable HTTP, read-only): `https://auroraoval.com/mcp`
+- Companion MIT MCP connector repo: [StoicEnso/auroraoval-mcp](https://github.com/StoicEnso/auroraoval-mcp)
+
 ## Key Findings
 
 - Across `92,502` matched nighttime hub-hours (`is_day = 0`), `17,070` hours (`18.5%`) had modelled ERA5 total cloud cover at or below `30%`.
