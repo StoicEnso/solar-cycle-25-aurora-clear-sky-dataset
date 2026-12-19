@@ -13,6 +13,14 @@ Live CSV source endpoint: `https://auroraoval.com/api/studies/solar-cycle-25-26.
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://auroraoval.com/mcp`
 - Companion MIT MCP connector repo: [StoicEnso/auroraoval-mcp](https://github.com/StoicEnso/auroraoval-mcp)
 
+## Video Walkthroughs
+
+Channel: [AuroraOval on YouTube (`@AuroraOvalApp`)](https://www.youtube.com/channel/UC9xEkyr4OKcdWkwq9DEqIUg)
+
+- [Best Northern Lights Forecast App 2027 (Why Kp Lies in Clouds)](https://youtu.be/dIc78oHbFak) (live walkthrough combining L1 solar wind, `< -12°` astronomical darkness, and hourly cloud cover)
+- [Why 80% of Aurora Storms Are Clouded Out (Best Aurora Tools 2027)](https://youtu.be/zUsVA8tfNTo) (Solar Cycle 25 reanalysis chart, clear-sky odds, embeddable widgets, and Remote MCP overview)
+- [Why Kp 5 Aurora Alerts Wake You Up Under Clouds #shorts](https://youtube.com/shorts/loXyT3CLlbo) (60-second Short explaining why planetary Kp alerts need local cloud filtering)
+
 ## Key Findings
 
 - Across `92,502` matched nighttime hub-hours (`is_day = 0`), `17,070` hours (`18.5%`) had modelled ERA5 total cloud cover at or below `30%`.
