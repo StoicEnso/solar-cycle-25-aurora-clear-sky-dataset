@@ -11,6 +11,9 @@ Live CSV source endpoint: `https://auroraoval.com/api/studies/solar-cycle-25-26.
 ## Related Live Guides & Remote MCP
 
 - Clear-sky guide: [Aurora Forecast vs. Cloud Cover](https://auroraoval.com/guides/aurora-forecast-vs-cloud-cover)
+- 3-way hub comparison: [Tromso vs. Abisko vs. Rovaniemi Clear-Sky Aurora Comparison](https://auroraoval.com/compare/tromso-vs-abisko-vs-rovaniemi-aurora)
+- Lodge & hospitality displays: [Lodge Lobby TV Dashboard](https://auroraoval.com/lodge-lobby-tv-dashboard)
+- Clear-sky odds research hub: [Clear-Sky Aurora Odds Research Hub](https://auroraoval.com/research/clear-sky-aurora-odds)
 - Live MCP & API documentation: [auroraoval.com/docs](https://auroraoval.com/docs)
 - Remote MCP endpoint (Streamable HTTP, read-only): `https://auroraoval.com/mcp`
 - Google A2A Agent Card (live JSON): `https://auroraoval.com/.well-known/agent.json`
